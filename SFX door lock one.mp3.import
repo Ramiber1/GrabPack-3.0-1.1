@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c44gxe6jlkfnq"
+path="res://.godot/imported/SFX door lock one.mp3-08df3c74e01c2722181c813c965615cd.mp3str"
+
+[deps]
+
+source_file="res://Door/SFX door lock one.mp3"
+dest_files=["res://.godot/imported/SFX door lock one.mp3-08df3c74e01c2722181c813c965615cd.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
